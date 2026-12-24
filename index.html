@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Be Kind Community | بيكايند كوميونيتي</title>
+  <meta name="application-name" content="Be Kind Community">
+  <meta name="description" content="Be Kind Community (BK), بيكايند كوميونيتي: Be Kind Hangout on Roblox, Discord and TikTok.">
+  <meta property="og:site_name" content="Be Kind Community">
+  <meta property="og:title" content="Be Kind Community | بيكايند كوميونيتي">
+  <meta property="og:description" content="A Libyan-inspired city on Roblox, and the community that builds it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://h7assan1.github.io/bekind-community/">
+  <meta property="og:image" content="https://h7assan1.github.io/bekind-community/media/emblem.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060606">
+  <link rel="icon" href="media/bk-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#explore" data-t="skip">Skip to content</a>
+  <canvas id="emblem" aria-hidden="true"></canvas>
+
+  <header>
+    <a class="brand" href="#top">BE KIND</a>
+    <button id="language" type="button" lang="ar">العربية</button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <img class="still" src="media/emblem.jpg" alt="" width="1200" height="800">
+      <p class="hint" data-t="hint" aria-hidden="true">Drag to spin</p>
+      <div class="hero-text">
+        <h1 data-t="heroTitle">Be Kind Community</h1>
+        <p data-t="heroText">A city built for good company</p>
+      </div>
+      <a class="button" id="hero-action" href="#explore"></a>
+    </section>
+
+    <section class="cards" id="explore">
+      <article class="card game" data-tilt="3">
+        <div class="view" id="view"></div>
+        <div class="game-top">
+          <span id="game-platform"></span><span class="status" id="game-status"></span>
+        </div>
+        <div class="game-text">
+          <h2 id="game-name"></h2>
+          <p class="place" aria-live="polite"><strong id="place-name"></strong> <span id="place-text"></span></p>
+          <p class="facts" id="facts"></p>
+          <div id="game-play"></div>
+        </div>
+        <div class="places" id="places" role="group" data-t-label="places" aria-label="Places in the city"></div>
+        <small id="source"></small>
+      </article>
+      <div class="channels" id="channels"></div>
+    </section>
+
+    <section class="more">
+      <div>
+        <h2 data-t="nextTitle">Next from BK</h2>
+        <ul id="updates"></ul>
+      </div>
+      <form id="link-form" novalidate>
+        <h2 data-t="linkTitle">Roblox account</h2>
+        <p class="connection"><i aria-hidden="true"></i><span id="link-status" role="status"></span></p>
+        <label for="user-id" data-t="linkLabel">Roblox UserId</label>
+        <div class="field">
+          <input id="user-id" name="userId" type="text" inputmode="numeric" autocomplete="off" maxlength="16" dir="ltr" aria-describedby="link-help">
+          <button type="submit" data-t="linkSave">Save</button>
+          <button type="button" id="link-remove" class="quiet" data-t="linkRemove" hidden>Remove</button>
+        </div>
+        <p id="link-help" class="help"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer data-t="footer">Be Kind Community is independent. It is not run or endorsed by Roblox, Discord or TikTok.</footer>
+
+  <noscript><p class="noscript">This page needs JavaScript. You can still find us on <a href="https://discord.gg/WFPx966UGk">Discord</a> and <a href="https://www.tiktok.com/@be_kind905">TikTok</a>.</p></noscript>
+
+  <script src="data.js"></script>
+  <script src="roblox-link.js"></script>
+  <script src="app.js"></script>
+  <script src="emblem.js"></script>
+</body>
+</html>
