@@ -28,11 +28,11 @@ window.BK_DATA = {
   flagship: {
     name: { en: "Be Kind Hangout", ar: "Be Kind Hangout" },
     platform: { en: "Roblox", ar: "روبلوكس" },
-    status: { en: "Ready to launch", ar: "جاهزة للانطلاق" },
+    status: { en: "Play now", ar: "العب الآن" },
 
     // Put the Roblox game link between the quotes when the game is public.
     // While it is empty, the page shows no Play button.
-    playUrl: "",
+    playUrl: "https://www.roblox.com/games/98825613978730",
 
     facts: [
       { number: "16", label: { en: "players", ar: "لاعبًا" } },
@@ -109,7 +109,7 @@ window.BK_DATA = {
   announcements: [
     {
       date: "2026-12-24",
-      title: { en: "Be Kind Hangout is ready to launch", ar: "‏Be Kind Hangout جاهزة للانطلاق" }
+      title: { en: "Be Kind Hangout is live on Roblox", ar: "‏Be Kind Hangout متاحة الآن على روبلوكس" }
     },
     {
       date: "2026-12-24",
